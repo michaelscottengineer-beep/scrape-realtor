@@ -1,0 +1,21 @@
+import "dotenv/config";
+
+const env = process.env;
+
+export const ENV = {
+  FIREBASE_API_KEY: env.FIREBASE_API_KEY,
+  FIREBASE_AUTH_DOMAIN: env.FIREBASE_AUTH_DOMAIN,
+  FIREBASE_PROJECT_ID: env.FIREBASE_PROJECT_ID,
+  FIREBASE_STORAGE_BUCKET: env.FIREBASE_STORAGE_BUCKET,
+  FIREBASE_MESSAGING_SENDER_ID: env.FIREBASE_MESSAGING_SENDER_ID,
+  FIREBASE_APP_ID: env.FIREBASE_APP_ID,
+  FIREBASE_MEASUREMENT_ID: env.FIREBASE_MEASUREMENT_ID,
+};
+
+
+export const TARGET_URL = 'https://www.realtor.com';
+
+
+export const GOTO = {
+  FIND_AND_AGENT: 'realestateagents',
+}
